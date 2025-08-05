@@ -1,0 +1,2 @@
+solo        2671  0.0  0.0  19692  4992 pts/0    Ss   14:54   0:00 bash
+solo        3495  0.0  0.0  17812  2340 pts/0    S+   15:59   0:00 grep --color=auto bash

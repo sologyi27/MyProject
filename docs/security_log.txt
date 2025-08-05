@@ -1,0 +1,15 @@
+2025-08-03T18:53:30.366117+00:00 sologyi sudo: pam_unix(sudo:session): session opened for user root(uid=0) by solo(uid=1000)
+2025-08-03T18:53:32.123440+00:00 sologyi sudo: pam_unix(sudo:session): session closed for user root
+2025-08-03T18:53:50.511465+00:00 sologyi sudo:     solo : TTY=pts/0 ; PWD=/home/solo ; USER=root ; COMMAND=/usr/sbin/ufw allow ssh
+2025-08-03T18:53:50.512739+00:00 sologyi sudo: pam_unix(sudo:session): session opened for user root(uid=0) by solo(uid=1000)
+2025-08-03T18:53:50.623534+00:00 sologyi sudo: pam_unix(sudo:session): session closed for user root
+2025-08-03T18:54:19.270201+00:00 sologyi sudo:     solo : TTY=pts/0 ; PWD=/home/solo ; USER=root ; COMMAND=/usr/sbin/ufw allow 8000
+2025-08-03T18:54:19.270761+00:00 sologyi sudo: pam_unix(sudo:session): session opened for user root(uid=0) by solo(uid=1000)
+2025-08-03T18:54:19.416394+00:00 sologyi sudo: pam_unix(sudo:session): session closed for user root
+2025-08-03T18:54:28.735368+00:00 sologyi sudo:     solo : TTY=pts/0 ; PWD=/home/solo ; USER=root ; COMMAND=/usr/sbin/ufw enable
+2025-08-03T18:54:28.736354+00:00 sologyi sudo: pam_unix(sudo:session): session opened for user root(uid=0) by solo(uid=1000)
+2025-08-03T18:54:29.140205+00:00 sologyi sudo: pam_unix(sudo:session): session closed for user root
+2025-08-03T18:55:01.098565+00:00 sologyi CRON[4466]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2025-08-03T18:55:01.103707+00:00 sologyi CRON[4466]: pam_unix(cron:session): session closed for user root
+2025-08-03T18:59:15.408525+00:00 sologyi sudo:     solo : TTY=pts/0 ; PWD=/home/solo ; USER=root ; COMMAND=/usr/bin/tail -n 15 /var/log/auth.log
+2025-08-03T18:59:15.409464+00:00 sologyi sudo: pam_unix(sudo:session): session opened for user root(uid=0) by solo(uid=1000)
